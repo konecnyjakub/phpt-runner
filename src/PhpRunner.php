@@ -94,7 +94,7 @@ final readonly class PhpRunner
             $this->createPipesSpec($captureStdin, $captureStdout, $captureStderr), // @phpstan-ignore argument.type
             $pipes,
             $workingDirectory,
-            $env
+            array_merge(getenv(), $env)
         );
         if ($process === false) {
             return "";

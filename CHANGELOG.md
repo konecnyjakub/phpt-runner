@@ -1,3 +1,7 @@
+Version 0.5.1
+- normalized line endings in parsed sections
+- all env variables from current process are now passed to run scripts
+
 Version 0.5.0
 - implemented sections POST, GZIP_POST, DEFLATE_POST, POST_RAW and PUT
 - added events to TestsRunner
